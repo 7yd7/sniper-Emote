@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 67861,
-  "lastUpdate": "2026-12-22T22:47:12.889Z",
+  "totalItems": 67887,
+  "lastUpdate": "2026-12-23T03:06:31.654Z",
   "data": [
     {
       "id": 3360689775,
@@ -271446,6 +271446,110 @@
     {
       "id": 85063649565306,
       "name": "Final Boss Aura"
+    },
+    {
+      "id": 77574961924985,
+      "name": "Love Scenario - syt"
+    },
+    {
+      "id": 130353243537894,
+      "name": "Glacier Glide"
+    },
+    {
+      "id": 96390356236362,
+      "name": "Officer's Salute"
+    },
+    {
+      "id": 134211171653296,
+      "name": "Clockwork Wind-Up"
+    },
+    {
+      "id": 86280330437668,
+      "name": "Pocket Watch Check"
+    },
+    {
+      "id": 128359137190323,
+      "name": "Sovereign's Decree"
+    },
+    {
+      "id": 86557696783409,
+      "name": "Heel Swing"
+    },
+    {
+      "id": 102398059439524,
+      "name": "All I Want For Christmas Dance Emote"
+    },
+    {
+      "id": 115979472280833,
+      "name": "Aura Levitation"
+    },
+    {
+      "id": 74320819078448,
+      "name": "Zero Gravity Jump (Requires Gravity Coil)"
+    },
+    {
+      "id": 119112840345088,
+      "name": "Cola Cheers (Requires Gear Bloxy Cola)"
+    },
+    {
+      "id": 131391986126395,
+      "name": "Toy fall R15"
+    },
+    {
+      "id": 81164565693649,
+      "name": "More - illit [more more more!!]"
+    },
+    {
+      "id": 79073609832268,
+      "name": "Hypnotic Dance"
+    },
+    {
+      "id": 125602502949921,
+      "name": "Never Ran"
+    },
+    {
+      "id": 85961212754653,
+      "name": "Huss Huss Huss"
+    },
+    {
+      "id": 121700113075051,
+      "name": "Jingle Bell Rock Brazil"
+    },
+    {
+      "id": 79021936015690,
+      "name": "Jersey Bounce"
+    },
+    {
+      "id": 122890681696508,
+      "name": "Montagem da Chupeta"
+    },
+    {
+      "id": 129907874047702,
+      "name": "EVERYDAY I'M SHUFFLIN'"
+    },
+    {
+      "id": 101541365876385,
+      "name": "Rollie Dance"
+    },
+    {
+      "id": 78568863188965,
+      "name": "Wall Aura Farm Pose"
+    },
+    {
+      "id": 91647310807623,
+      "name": "12 to 12 Emote"
+    },
+    {
+      "id": 93440912114488,
+      "name": "👽Me, My Dab And I"
+    },
+    {
+      "id": 127269935536685,
+      "name": "Shanshenbu"
+    },
+    {
+      "id": 118102269654486,
+      "name": "You're Under Arrest Emote"
     }
   ]
 }
