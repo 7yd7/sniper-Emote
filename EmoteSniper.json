@@ -1,7 +1,7 @@
 {
   "keyword": null,
-  "totalItems": 68377,
-  "lastUpdate": "2026-12-25T04:45:12.938Z",
+  "totalItems": 68392,
+  "lastUpdate": "2026-12-25T11:58:17.396Z",
   "data": [
     {
       "id": 3360689775,
@@ -273510,6 +273510,66 @@
     {
       "id": 113089215983857,
       "name": "Levitation Emote Animation"
+    },
+    {
+      "id": 117624530885446,
+      "name": "Jimmy Neutron Dance"
+    },
+    {
+      "id": 109738481854754,
+      "name": "♡ pop pop! cute bouncy dance"
+    },
+    {
+      "id": 73753144239781,
+      "name": "♡ ahem! cute bouncy dance"
+    },
+    {
+      "id": 89490424694194,
+      "name": "⏳[LIMITED] ♡ Elegant Diva Float (Idle, Pose) ♡"
+    },
+    {
+      "id": 118834530289654,
+      "name": "♡ Diva Aura Float"
+    },
+    {
+      "id": 126979847687657,
+      "name": "♡ Kawaii Anime Girl Hands On Cheeks Shocked Pose"
+    },
+    {
+      "id": 96148400133147,
+      "name": "[WORKING] OP NOCLIP UNIVERSAL EMOTE V2"
+    },
+    {
+      "id": 107738991606265,
+      "name": "cute floating side sit"
+    },
+    {
+      "id": 86373521689290,
+      "name": "cutesy kitty sit arm wave away anime pose"
+    },
+    {
+      "id": 80423047841356,
+      "name": "Airplane"
+    },
+    {
+      "id": 86276920780466,
+      "name": "Waiter Dance"
+    },
+    {
+      "id": 139135090277640,
+      "name": "Can I Ride Dance"
+    },
+    {
+      "id": 114164857958939,
+      "name": "This Generation Dance"
+    },
+    {
+      "id": 140029858605646,
+      "name": "[⭐] Ninja Style Dance"
+    },
+    {
+      "id": 121866704191021,
+      "name": "악몽코끼리 笑ったら負け"
     }
   ]
 }
